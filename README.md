@@ -22,38 +22,38 @@ Insurance companies process thousands of medical claims each year. Without effec
 
 > PSQL
 
- analysis queries
- Monthly claim trend
- Policy-type analysis
- Hospital-tier analysis
- State analysis
- Cashless-claim analysis
- Diabetes and hypertension analysis
- Tobacco-usage analysis
- Age-group analysis
- Top 10 hospitals by claim amount
- High-value claims
- Claim validation query
+- analysis queries
+- Monthly claim trend
+- Policy-type analysis
+- Hospital-tier analysis
+- State analysis
+- Cashless-claim analysis
+- Diabetes and hypertension analysis
+- Tobacco-usage analysis
+- Age-group analysis
+- Top 10 hospitals by claim amount
+- High-value claims
+- Claim validation query
 
 > PYTHON
 
- Remove extra spaces from text columns
- Standardize categories
- Clean annual income
- Convert monetary columns to numeric
- Convert dates
- Convert binary columns into readable categories
- Missing-value report
- Duplicate check
- Create calculated columns
- Medical risk score
- Data-quality flags
- Overall KPIs
- Grouped analysis
- Monthly trend
- Visualizations
- Correlation heatmap
- Export cleaned dataset 
+- Remove extra spaces from text columns
+- Standardize categories
+- Clean annual income
+- Convert monetary columns to numeric
+- Convert dates
+- Convert binary columns into readable categories
+- Missing-value report
+- Duplicate check
+- Create calculated columns
+- Medical risk score
+- Data-quality flags
+- Overall KPIs
+- Grouped analysis
+- Monthly trend
+- Visualizations
+- Correlation heatmap
+- Export cleaned dataset 
  
 > POWER BI
 
